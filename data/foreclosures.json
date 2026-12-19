@@ -1,0 +1,1010 @@
+{
+"points": [
+{
+"foreclosure_id": "27262",
+"street": "864 EMILIO",
+"city": "CANUTILLO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9107805421,
+"lon": -106.589973503
+},
+{
+"foreclosure_id": "27329",
+"street": "864 EMILIO",
+"city": "CANUTILLO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9107805421,
+"lon": -106.589973503
+},
+{
+"foreclosure_id": "27238",
+"street": "713 JAIME",
+"city": "ANTHONY",
+"zip": "79821",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9941191279,
+"lon": -106.594325064
+},
+{
+"foreclosure_id": "27219",
+"street": "526 DEBRA",
+"city": "ANTHONY",
+"zip": "79821",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9961395984,
+"lon": -106.591295287
+},
+{
+"foreclosure_id": "27212",
+"street": "9908 LA MORENITA",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.6666528946,
+"lon": -106.310244437
+},
+{
+"foreclosure_id": "27325",
+"street": "13948 FORTUNA",
+"city": "CLINT",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.6089160168,
+"lon": -106.193504632
+},
+{
+"foreclosure_id": "27213",
+"street": "243 PVT JUAN GARCIA",
+"city": "SOCORRO",
+"zip": "79927",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.6398519768,
+"lon": -106.290387052
+},
+{
+"foreclosure_id": "27294",
+"street": "910 SGT JOSE GONZALES",
+"city": "SOCORRO",
+"zip": "79927",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.6452335518,
+"lon": -106.294858824
+},
+{
+"foreclosure_id": "27332",
+"street": "13558 INSPIRATION",
+"city": "SOCORRO",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.6489816626,
+"lon": -106.216233278
+},
+{
+"foreclosure_id": "27346",
+"street": "709 INGHAM",
+"city": "CLINT",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.657823358,
+"lon": -106.151982712
+},
+{
+"foreclosure_id": "27328",
+"street": "10472 KIRKLAND",
+"city": "SOCORRO",
+"zip": "79927",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.6599019559,
+"lon": -106.272799268
+},
+{
+"foreclosure_id": "27334",
+"street": "10360 VALLE FERTIL",
+"city": "SOCORRO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.6629098463,
+"lon": -106.281431815
+},
+{
+"foreclosure_id": "27327",
+"street": "15000 ASHFORD",
+"city": "HORIZON CITY",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.6868917842,
+"lon": -106.21523324
+},
+{
+"foreclosure_id": "27300",
+"street": "393 NIGHTHAVEN",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.6929310384,
+"lon": -106.231749765
+},
+{
+"foreclosure_id": "27295",
+"street": "8531 CHINCHILLA",
+"city": "EL PASO",
+"zip": "79907",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.7070353756,
+"lon": -106.335697503
+},
+{
+"foreclosure_id": "27345",
+"street": "7208 PONCE",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7430878255,
+"lon": -106.392510894
+},
+{
+"foreclosure_id": "27304",
+"street": "7556 TAXCO",
+"city": "EL PASO",
+"zip": "79915",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.7495520047,
+"lon": -106.359990183
+},
+{
+"foreclosure_id": "27232",
+"street": "10617 CANDLEWOOD",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7573883719,
+"lon": -106.339923693
+},
+{
+"foreclosure_id": "27323",
+"street": "5833 MAINZER",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7556591292,
+"lon": -106.417595082
+},
+{
+"foreclosure_id": "27257",
+"street": "7313 WILCOX",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7602426117,
+"lon": -106.371811672
+},
+{
+"foreclosure_id": "27222",
+"street": "543 DOLAN",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7597045793,
+"lon": -106.43395541
+},
+{
+"foreclosure_id": "27259",
+"street": "6108 GEIGER",
+"city": "EL PASO",
+"zip": "79905",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.7634987747,
+"lon": -106.413622514
+},
+{
+"foreclosure_id": "27225",
+"street": "801 UPSON",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7618966174,
+"lon": -106.498640501
+},
+{
+"foreclosure_id": "27324",
+"street": "521 RANDOLPH",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.763182934,
+"lon": -106.498046704
+},
+{
+"foreclosure_id": "27256",
+"street": "4100 PAISANO",
+"city": "EL PASO",
+"zip": "79905",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.7656332304,
+"lon": -106.442387859
+},
+{
+"foreclosure_id": "27343",
+"street": "2317 MYRTLE",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7732177428,
+"lon": -106.46356077
+},
+{
+"foreclosure_id": "27234",
+"street": "11158 EBB TIDE",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7822396699,
+"lon": -106.30900984
+},
+{
+"foreclosure_id": "27309",
+"street": "3333 VOSS",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7899754309,
+"lon": -106.320904894
+},
+{
+"foreclosure_id": "27288",
+"street": "8413 HOPEWELL",
+"city": "EL PASO",
+"zip": "79925",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.7895768308,
+"lon": -106.375819706
+},
+{
+"foreclosure_id": "27338",
+"street": "2926 FRANKFORT",
+"city": "EL PASO",
+"zip": "79930",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7983228595,
+"lon": -106.460154411
+},
+{
+"foreclosure_id": "27252",
+"street": "245 LOMONT",
+"city": "EL PASO",
+"zip": "79912",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.8249384841,
+"lon": -106.531083517
+},
+{
+"foreclosure_id": "27218",
+"street": "6040 CABRILLO",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.826508156,
+"lon": -106.536319277
+},
+{
+"foreclosure_id": "27284",
+"street": "409 SHARONDALE",
+"city": "EL PASO",
+"zip": "79912",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.8345341683,
+"lon": -106.513397216
+},
+{
+"foreclosure_id": "27296",
+"street": "5806 DIAMOND POINT",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.8364634467,
+"lon": -106.523067835
+},
+{
+"foreclosure_id": "27258",
+"street": "400 ANA",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.8474261342,
+"lon": -106.569894839
+},
+{
+"foreclosure_id": "27302",
+"street": "5353 HUNTERS GLENN",
+"city": "EL PASO",
+"zip": "79932",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.8538314071,
+"lon": -106.609354758
+},
+{
+"foreclosure_id": "27220",
+"street": "8818 MOUNT DELANO",
+"city": "EL PASO",
+"zip": "79904",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.8647662498,
+"lon": -106.414808177
+},
+{
+"foreclosure_id": "27276",
+"street": "5617 WREN",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.877685941,
+"lon": -106.409128148
+},
+{
+"foreclosure_id": "27321",
+"street": "4612 R L SHOEMAKER",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.8785528986,
+"lon": -106.434641271
+},
+{
+"foreclosure_id": "27289",
+"street": "7032 LUZ DE ESPEJO",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.8760441511,
+"lon": -106.553531483
+},
+{
+"foreclosure_id": "27249",
+"street": "1639 PLAYA DEL SOL",
+"city": "EL PASO",
+"zip": "79911",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.8820308561,
+"lon": -106.557125152
+},
+{
+"foreclosure_id": "27342",
+"street": "10261 RUSHING",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9090667583,
+"lon": -106.423666192
+},
+{
+"foreclosure_id": "27331",
+"street": "10825 OBSIDIAN",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.927392483,
+"lon": -106.381172304
+},
+{
+"foreclosure_id": "27271",
+"street": "10908 STONEBRIDGE",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.9290275899,
+"lon": -106.392670516
+},
+{
+"foreclosure_id": "27211",
+"street": "10900 NATHAN BAY",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9286881417,
+"lon": -106.400462329
+},
+{
+"foreclosure_id": "27217",
+"street": "4744 ROBERT ACOSTA",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9285274619,
+"lon": -106.434848899
+},
+{
+"foreclosure_id": "27273",
+"street": "5489 IGNACIO FRIAS",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9389750337,
+"lon": -106.415466317
+},
+{
+"foreclosure_id": "27303",
+"street": "4368 LOMA RICA",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.9379672957,
+"lon": -106.443251553
+},
+{
+"foreclosure_id": "27291",
+"street": "11308 ACOMA",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.939608037,
+"lon": -106.430589115
+},
+{
+"foreclosure_id": "27223",
+"street": "11344 WEST RANCH",
+"city": "EL PASO",
+"zip": "79934",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9407206556,
+"lon": -106.42835382
+},
+{
+"foreclosure_id": "27231",
+"street": "12028 COPPER MINE",
+"city": "EL PASO",
+"zip": "79934",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.958858476,
+"lon": -106.368442853
+},
+{
+"foreclosure_id": "27272",
+"street": "12085 COPPER VALLEY",
+"city": "EL PASO",
+"zip": "79934",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9600893445,
+"lon": -106.373856843
+},
+{
+"foreclosure_id": "180",
+"street": "523 LONGLEAF",
+"city": "SOCORRO",
+"zip": "79928",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.6986038604,
+"lon": -106.257243509
+},
+{
+"foreclosure_id": "27270",
+"street": "13471 HALIFAX",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7000090162,
+"lon": -106.225467964
+},
+{
+"foreclosure_id": "27247",
+"street": "620 LICHFIELD",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.701321927,
+"lon": -106.22977925
+},
+{
+"foreclosure_id": "27293",
+"street": "721 DESERT ASH",
+"city": "HORIZON CITY",
+"zip": "79928",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.7043177364,
+"lon": -106.194397739
+},
+{
+"foreclosure_id": "27246",
+"street": "13494 EVERINGHAM",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7030789515,
+"lon": -106.224593991
+},
+{
+"foreclosure_id": "27215",
+"street": "1295 HIDDEN BEND",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.729763796,
+"lon": -106.254858743
+},
+{
+"foreclosure_id": "27287",
+"street": "11871 SCOTT SIMPSON",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7462527541,
+"lon": -106.290690397
+},
+{
+"foreclosure_id": "27340",
+"street": "14303 SOUTH CAVE",
+"city": "EL PASO",
+"zip": "79938",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7700950669,
+"lon": -106.224116266
+},
+{
+"foreclosure_id": "27265",
+"street": "2208 AMBER POINT",
+"city": "EL PASO",
+"zip": "79938",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7702589075,
+"lon": -106.227800562
+},
+{
+"foreclosure_id": "27261",
+"street": "14381 NORTH CAVE",
+"city": "EL PASO",
+"zip": "79938",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.7762354213,
+"lon": -106.218218235
+},
+{
+"foreclosure_id": "27275",
+"street": "2437 ROBERT WYNN",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.7772735833,
+"lon": -106.296461249
+},
+{
+"foreclosure_id": "27230",
+"street": "2501 LAKE VICTORIA",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7776148681,
+"lon": -106.301075671
+},
+{
+"foreclosure_id": "27268",
+"street": "12499 TIERRA BELLA",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7821236257,
+"lon": -106.256337352
+},
+{
+"foreclosure_id": "27281",
+"street": "3200 TIERRA PALMA",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7888959684,
+"lon": -106.261836567
+},
+{
+"foreclosure_id": "27235",
+"street": "14689 HOLSTEINER",
+"city": "EL PASO",
+"zip": "79938",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7970340415,
+"lon": -106.209518208
+},
+{
+"foreclosure_id": "27290",
+"street": "3480 RISING SUN",
+"city": "EL PASO",
+"zip": "79936",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.7937369893,
+"lon": -106.300400442
+},
+{
+"foreclosure_id": "27278",
+"street": "3430 LIBERATOR",
+"city": "CLINT",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7991046351,
+"lon": -106.184411227
+},
+{
+"foreclosure_id": "27298",
+"street": "3560 AL ROBERTS",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7972987031,
+"lon": -106.268913337
+},
+{
+"foreclosure_id": "27305",
+"street": "3512 RED FOX",
+"city": "EL PASO",
+"zip": "79936",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7972316661,
+"lon": -106.303772625
+},
+{
+"foreclosure_id": "27248",
+"street": "3717 TEXAS STAR",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.8023995987,
+"lon": -106.280020139
+},
+{
+"foreclosure_id": "27244",
+"street": "4969 MARGARITA TALAMANTES",
+"city": "EL PASO",
+"zip": "79938",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.822181439,
+"lon": -106.249907182
+},
+{
+"foreclosure_id": "27335",
+"street": "7250 OVERLAND STAGE",
+"city": "CLINT",
+"zip": "",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.9209261708,
+"lon": -106.067679245
+},
+{
+"foreclosure_id": "27279",
+"street": "6208 KINGS RIVER",
+"city": "EL PASO",
+"zip": "79932",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.8806698997,
+"lon": -106.622092242
+},
+{
+"foreclosure_id": "27282",
+"street": "1413 DOMINIC ANAKIN",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7339408889,
+"lon": -106.25103438
+},
+{
+"foreclosure_id": "27250",
+"street": "12444 CHAMBERLAIN",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7036038803,
+"lon": -106.247404558
+},
+{
+"foreclosure_id": "27322",
+"street": "965 MAXIMO",
+"city": "EL PASO",
+"zip": "79932",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.8657569813,
+"lon": -106.625648295
+},
+{
+"foreclosure_id": "27255",
+"street": "796 KERCONELL",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7059382503,
+"lon": -106.233087334
+},
+{
+"foreclosure_id": "27251",
+"street": "13216 WILLITOFT",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7051626016,
+"lon": -106.232448314
+},
+{
+"foreclosure_id": "27260",
+"street": "14229 ANTWERP",
+"city": "HORIZON CITY",
+"zip": "79928",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.6621122182,
+"lon": -106.195675982
+},
+{
+"foreclosure_id": "27301",
+"street": "14220 DESIERTO BUENO",
+"city": "HORIZON CITY",
+"zip": "79928",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.657965878,
+"lon": -106.196084952
+},
+{
+"foreclosure_id": "27292",
+"street": "5825 SIXTA",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-11-10",
+"lat": 31.8671992176,
+"lon": -106.601964455
+},
+{
+"foreclosure_id": "27245",
+"street": "14377 HIGH ROCK",
+"city": "EL PASO",
+"zip": "79938",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7717147868,
+"lon": -106.219081234
+},
+{
+"foreclosure_id": "27243",
+"street": "11277 CIELO MAR",
+"city": "SOCORRO",
+"zip": "79927",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.6654063644,
+"lon": -106.254486133
+},
+{
+"foreclosure_id": "27267",
+"street": "14829 BOBBY JOE HILL",
+"city": "EL PASO",
+"zip": "79938",
+"sale_date": "12/01/2026",
+"first_seen": "2026-11-10",
+"lat": 31.7977570613,
+"lon": -106.204779092
+},
+{
+"foreclosure_id": "27393",
+"street": "1470 O\"SULLIVAN",
+"city": "SOCORRO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.6458743928,
+"lon": -106.219752034
+},
+{
+"foreclosure_id": "27394",
+"street": "14420 COLINA CORONA",
+"city": "SOCORRO",
+"zip": "79928",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.6465675161,
+"lon": -106.221929179
+},
+{
+"foreclosure_id": "27350",
+"street": "14404 SABIO",
+"city": "HORIZON CITY",
+"zip": "79928",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.6530697295,
+"lon": -106.188687466
+},
+{
+"foreclosure_id": "27395",
+"street": "408 SYCAMORE",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.7529868735,
+"lon": -106.379838451
+},
+{
+"foreclosure_id": "27392",
+"street": "4100 PAISANO",
+"city": "EL PASO",
+"zip": "79905",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.7656332304,
+"lon": -106.442387859
+},
+{
+"foreclosure_id": "27396",
+"street": "4100 PAISANO",
+"city": "EL PASO",
+"zip": "79905",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.7656332304,
+"lon": -106.442387859
+},
+{
+"foreclosure_id": "27348",
+"street": "5408 EDMONTON",
+"city": "EL PASO",
+"zip": "79924",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.9068115575,
+"lon": -106.417252985
+},
+{
+"foreclosure_id": "27385",
+"street": "12044 SILVER CROWN",
+"city": "EL PASO",
+"zip": "79928",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.6971483935,
+"lon": -106.265411725
+},
+{
+"foreclosure_id": "27390",
+"street": "1444 JOHN PHELAN",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.7337762555,
+"lon": -106.285924622
+},
+{
+"foreclosure_id": "27401",
+"street": "1481 GEORGE DIETER",
+"city": "EL PASO",
+"zip": "79936",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.7429170269,
+"lon": -106.302336005
+},
+{
+"foreclosure_id": "27387",
+"street": "11345 JAMES GRANT",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.7592104375,
+"lon": -106.303822802
+},
+{
+"foreclosure_id": "27352",
+"street": "11533 JERRY LEWIS",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.7627741539,
+"lon": -106.293486444
+},
+{
+"foreclosure_id": "27349",
+"street": "12276 GOLDEN SUN",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.7719878989,
+"lon": -106.263529775
+},
+{
+"foreclosure_id": "27359",
+"street": "14318 ISLAND POINT",
+"city": "EL PASO",
+"zip": "",
+"sale_date": "01/05/2027",
+"first_seen": "2026-12-02",
+"lat": 31.7958378437,
+"lon": -106.222297742
+}
+],
+"n_snapshots": 2,
+"snapshot_dates": [
+"2026-11-10",
+"2026-12-02"
+],
+"note": "Accumulating monthly snapshots of El Paso County's open Foreclosure Map feed. Not yet used as a clustering input -- shown as a standalone overlay while history builds up."
+}

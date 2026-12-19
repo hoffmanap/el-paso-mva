@@ -84,6 +84,7 @@ header{
 .leg-divider{height:1px; background:var(--line); margin:6px 0}
 .leg-sw-hatch{background-image:repeating-linear-gradient(45deg, var(--ink-dim) 0 1.5px, transparent 1.5px 4px); background-color:var(--insuff-fill); opacity:.8}
 .leg-sw-dot{background:var(--gold); border-radius:50%; border:1.5px solid #fff; box-shadow:0 0 0 1px rgba(0,0,0,.2)}
+.leg-sw-dot-red{background:var(--mF)}
 .leg-note{font-size:10.5px; color:var(--ink-dim); margin-top:2px; padding-left:2px}
 
 #statbar{
@@ -235,8 +236,9 @@ header{
         <strong>Foreclosures:</strong> the county's searchable foreclosure form is CAPTCHA-gated and only returns legal
         descriptions, not addresses or coordinates. A companion map feed on the same county site is open and geocoded,
         but only ever shows the next posted sale date (Texas law requires posting 21+ days ahead) &mdash; so rather than
-        one static pull, a scheduled job snapshots it monthly and accumulates a real history over time. Not yet
-        enough months of data to use as a clustering input; this will fold in once a meaningful history builds up.
+        one static pull, a scheduled job snapshots it monthly and accumulates a real history over time (shown as a red-dot
+        overlay below, toggle it in the legend). Still just a handful of snapshots, so not yet enough to fold into the
+        clustering model itself &mdash; that will happen once a meaningful history builds up.
         <br><br>
         <strong>Subsidized housing:</strong> HUD's Low-Income Housing Tax Credit (LIHTC) database is a live, geocoded,
         nationwide feed &mdash; pulled in here as gold dots (88 El Paso County properties, 5,888 low-income units). Also
@@ -246,8 +248,13 @@ header{
         Choice Vouchers) isn't public at any address level &mdash; voucher-holder locations are individual-household data
         HUD doesn't release.
         <br><br>
-        <strong>Known gaps vs. a full MVA:</strong> foreclosure history still accumulating (see above); subsidized-housing
-        share isn't yet folded into the clustering model itself, just shown as an overlay.
+        <strong>Median household income:</strong> about 90 block groups have no Census-published median (ACS suppresses
+        medians, unlike simple counts, when the sample is too small to interpolate one reliably) despite having real
+        housing-unit and vacancy data. Where that happens, the parent tract's median is shown instead, labeled "tract est."
+        Income was never a clustering input, so this only affects the detail panel, not the market typology.
+        <br><br>
+        <strong>Known gaps vs. a full MVA:</strong> foreclosure history and subsidized-housing share are both shown as
+        overlays, not yet folded into the clustering model itself.
       </div>
     </div>
   </div>
@@ -335,28 +342,30 @@ function styleFor(feature){
   };
 }
 
-let subsidizedOn = true;
-function renderOverlayToggle(nProps, nUnits){
+const overlayState = {}; // key -> {on, layer, label, note, swatchClass}
+function renderOverlayToggles(){
   const el = document.getElementById('overlay-rows');
   if(!el) return;
   el.innerHTML = '';
-  const row = document.createElement('div');
-  row.className = 'leg-row' + (subsidizedOn ? '' : ' dim');
-  row.innerHTML = `<span class="leg-sw leg-sw-dot"></span>
-    <span class="leg-label">Subsidized housing (LIHTC)</span>
-    <span class="leg-n">${nProps}</span>`;
-  row.onclick = ()=>{
-    subsidizedOn = !subsidizedOn;
-    if(subsidizedLayer){
-      if(subsidizedOn) map.addLayer(subsidizedLayer); else map.removeLayer(subsidizedLayer);
+  Object.entries(overlayState).forEach(([key, o])=>{
+    const row = document.createElement('div');
+    row.className = 'leg-row' + (o.on ? '' : ' dim');
+    row.innerHTML = `<span class="leg-sw ${o.swatchClass}"></span>
+      <span class="leg-label">${o.label}</span>
+      <span class="leg-n">${o.count}</span>`;
+    row.onclick = ()=>{
+      o.on = !o.on;
+      if(o.layer){ if(o.on) map.addLayer(o.layer); else map.removeLayer(o.layer); }
+      renderOverlayToggles();
+    };
+    el.appendChild(row);
+    if(o.note){
+      const note = document.createElement('div');
+      note.className = 'leg-note';
+      note.textContent = o.note;
+      el.appendChild(note);
     }
-    renderOverlayToggle(nProps, nUnits);
-  };
-  el.appendChild(row);
-  const note = document.createElement('div');
-  note.className = 'leg-note';
-  note.textContent = `${fmt(nUnits)} low-income units across ${nProps} properties`;
-  el.appendChild(note);
+  });
 }
 
 function renderLegend(counts, total){
@@ -437,7 +446,7 @@ function openPanel(p){
     <div class="metric-grid">
       <div class="metric"><div class="mv">${fmtMoney(p.median_ppsf)}</div><div class="ml">Median $ / sqft</div></div>
       <div class="metric"><div class="mv">${p.median_dom? fmt(p.median_dom)+'d':'—'}</div><div class="ml">Days on market</div></div>
-      <div class="metric"><div class="mv">${p.median_hh_income? fmtMoney(p.median_hh_income):'—'}</div><div class="ml">Median HH income</div></div>
+      <div class="metric"><div class="mv">${p.median_hh_income? fmtMoney(p.median_hh_income):'—'}</div><div class="ml">Median HH income${p.income_is_tract_fallback? ' <span title="Block group too small for the Census Bureau to publish its own median; showing the parent tract\'s instead.">(tract est.)</span>':''}</div></div>
       <div class="metric"><div class="mv">${p.pre1960_share!=null? fmt(p.pre1960_share,0)+'%':'—'}</div><div class="ml">Built pre-1960</div></div>
     </div>
     <div class="barwrap">
@@ -467,12 +476,11 @@ document.getElementById('about-btn').onclick = ()=> document.getElementById('abo
 document.getElementById('about-close').onclick = ()=> document.getElementById('about').classList.remove('open');
 document.getElementById('about').addEventListener('click', (e)=>{ if(e.target.id==='about') e.currentTarget.classList.remove('open'); });
 
-let subsidizedLayer = null;
-
 Promise.all([
   fetch('data/mva_map.geojson').then(r=>r.json()),
-  fetch('data/subsidized_housing.json').then(r=>r.json()).catch(()=>null)
-]).then(([data, sub])=>{
+  fetch('data/subsidized_housing.json').then(r=>r.json()).catch(()=>null),
+  fetch('data/foreclosures.json').then(r=>r.json()).catch(()=>null)
+]).then(([data, sub, fc])=>{
   geo = data;
   const counts = {};
   DISPLAY_ORDER.forEach(t=>counts[t]=0);
@@ -500,7 +508,7 @@ Promise.all([
   document.getElementById('count-pill').textContent = data.features.length + ' block groups';
 
   if(sub && sub.points && sub.points.length){
-    subsidizedLayer = L.layerGroup(sub.points.map(p=>{
+    const subsidizedLayer = L.layerGroup(sub.points.map(p=>{
       const m = L.circleMarker([p.lat, p.lon], {
         radius: 5, weight: 1.5, color: '#fff',
         fillColor: resolveVar('--gold'), fillOpacity: 0.95
@@ -511,7 +519,35 @@ Promise.all([
       );
       return m;
     })).addTo(map);
-    renderOverlayToggle(sub.points.length, sub.points.reduce((s,p)=>s+(p.assisted_units||0),0));
+    const totalUnits = sub.points.reduce((s,p)=>s+(p.assisted_units||0),0);
+    overlayState.subsidized = {
+      on: true, layer: subsidizedLayer,
+      label: 'Subsidized housing (LIHTC)', count: sub.points.length,
+      note: `${fmt(totalUnits)} low-income units across ${sub.points.length} properties`,
+      swatchClass: 'leg-sw-dot'
+    };
   }
+
+  if(fc && fc.points && fc.points.length){
+    const foreclosureLayer = L.layerGroup(fc.points.map(p=>{
+      const m = L.circleMarker([p.lat, p.lon], {
+        radius: 5, weight: 1.5, color: '#fff',
+        fillColor: resolveVar('--mF'), fillOpacity: 0.95
+      });
+      m.bindTooltip(
+        `<strong>${p.street}${p.city? ', '+p.city:''}</strong><br>Posted sale: ${p.sale_date || '—'}<br>First seen: ${p.first_seen || '—'}`,
+        {sticky:true}
+      );
+      return m;
+    })).addTo(map);
+    overlayState.foreclosures = {
+      on: true, layer: foreclosureLayer,
+      label: 'Foreclosure postings', count: fc.points.length,
+      note: `${fc.n_snapshots} monthly snapshot${fc.n_snapshots===1?'':'s'} so far (${(fc.snapshot_dates||[]).join(', ')}) — still accumulating, not yet a clustering input`,
+      swatchClass: 'leg-sw-dot leg-sw-dot-red'
+    };
+  }
+
+  renderOverlayToggles();
 });
 </script>

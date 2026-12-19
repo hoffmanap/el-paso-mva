@@ -42,7 +42,8 @@ another city's MVA.
 
 - **Subsidized housing isn't a clustering input yet** — LIHTC is pulled in and mapped (see below), but it's shown as an overlay, not folded into the six indicators
 - **Section 8 is only partly available** — see below for what HUD does and doesn't publish
-- **Foreclosure history is still accumulating** — see below for why, and the plan to fold it in once there's enough history
+- **Foreclosure history is still accumulating** — now shown as a map overlay (see below) as of its 2nd monthly snapshot, but only 2 months in, nowhere near enough to be a clustering input
+- **~90 block groups have no Census-published median household income** — see below for why, and the tract-level fallback now in place
 
 ## The foreclosure data problem
 
@@ -61,16 +62,22 @@ sale. It's a live docket, not a historical archive.
 
 `foreclosures/fetch_foreclosures.py` snapshots that feed and de-duplicates
 by `ForeclosureId` into a running CSV. `.github/workflows/monthly-foreclosure-pull.yml`
-runs it on the 1st of each month and commits any new postings. Run it
-manually any time from the Actions tab, or locally:
+runs it on the 1st of each month and commits any new postings — confirmed
+running (two snapshots so far: 86 postings on 2026-11-10, 14 more on
+2026-12-02, 100 unique records total). Run it manually any time from the
+Actions tab, or locally:
 
 ```bash
 python3 foreclosures/fetch_foreclosures.py --out foreclosures/foreclosures_history.csv
 ```
 
-Given a year or two of accumulated snapshots, foreclosure density per
-block group becomes a real sixth-or-seventh clustering input alongside the
-indicators above.
+`scripts/build_foreclosures_layer.py` turns the running CSV into
+`data/foreclosures.json`, which the dashboard shows as a toggleable
+red-dot overlay (tooltip gives the address, posted sale date, and when it
+was first seen) — separate from the clustering model, since two months of
+snapshots isn't close to enough history yet. Given a year or two of
+accumulated snapshots, foreclosure density per block group becomes a real
+sixth-or-seventh clustering input alongside the indicators above.
 
 ## Subsidized housing: LIHTC yes, Section 8 partly
 
@@ -102,6 +109,28 @@ panel.
   housing authority's aggregate voucher count (no addresses), which adds
   nothing spatial here and isn't pulled in.
 
+## Why some block groups show no median household income
+
+About 90 of 598 block groups have no `median_hh_income` even though they
+clearly have people living in them — real housing-unit counts, vacancy
+rates, and owner-occupancy rates all present. This is a Census Bureau
+suppression rule, not a gap in this pipeline: vacancy and owner-occupancy
+come from simple ACS *counts* (tables B25002/B25003), which the Bureau
+publishes for almost every block group regardless of how few households
+were sampled, just with wider margins of error. Median household income
+(table B19013) is a *median*, and the Bureau only publishes one when the
+sample is large enough to interpolate it reliably — below that threshold
+it's suppressed outright (returned as null, not zero), even for block
+groups where every other indicator is fine.
+
+`scripts/build_income_fallback.py` fills the gap with the parent Census
+tract's median income (tracts almost always clear the sample-size bar),
+flagging those values `income_is_tract_fallback: true` so the dashboard
+can label them "(tract est.)" rather than presenting them as block-group
+precise. Income was never one of the six clustering indicators, so this
+only affects the detail panel, not the market typology. One block group's
+parent tract is *also* unpublished, so it stays blank.
+
 ## Rebuilding the analysis
 
 ```bash
@@ -119,6 +148,12 @@ python3 scripts/build_subsidized_housing.py
 
 # 5. Rebuild data/mva_map.geojson (block-group geometry + market_type + subsidized counts)
 python3 scripts/build_full_map.py
+
+# 6. Fill missing block-group income from the parent tract (edits data/mva_map.geojson in place)
+python3 scripts/build_income_fallback.py
+
+# 7. Turn the accumulating foreclosure CSV into a map layer (writes data/foreclosures.json)
+python3 scripts/build_foreclosures_layer.py
 ```
 
 Each script documents its inputs and assumptions inline.
